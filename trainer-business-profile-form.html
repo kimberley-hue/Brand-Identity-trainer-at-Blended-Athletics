@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trainer Brand &amp; Business Profile — Blended Athletics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;700;900&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#000000; --dark:#111B1E; --red:#F41823; --red-dark:#c9111a;
+    --yellow:#F2CD53; --grey:#D9D9D9; --grey-light:#F5F5F5; --white:#FFFFFF;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--grey-light); color:var(--dark);
+    font-family:'Montserrat',sans-serif; line-height:1.5;
+  }
+  h1,h2,h3,.brand-heading{ font-family:'Exo 2',sans-serif; font-weight:900; text-transform:uppercase; letter-spacing:0.01em; }
+  header{
+    background:var(--black); color:var(--white); padding:40px 20px 32px;
+    text-align:center;
+  }
+  header .eyebrow{ color:var(--yellow); font-family:'Exo 2',sans-serif; font-weight:700; letter-spacing:0.15em; font-size:13px; }
+  header h1{ font-size:clamp(28px,5vw,42px); margin:10px 0 14px; }
+  header p{ max-width:560px; margin:0 auto; color:var(--grey); font-size:15px; }
+  .wrap{ max-width:720px; margin:0 auto; padding:28px 18px 80px; }
+  .section{
+    background:var(--white); border-radius:10px; padding:26px 22px;
+    margin-bottom:22px; border:1px solid #e9e9e9;
+  }
+  .section .num{ color:var(--red); font-family:'Exo 2',sans-serif; font-weight:900; font-size:13px; letter-spacing:0.1em; }
+  .section h2{ font-size:22px; margin:4px 0 6px; color:var(--black); }
+  .section .kicker{ font-size:13px; color:#666; margin:0 0 18px; font-style:italic; }
+  .static-block{ background:var(--dark); color:var(--white); border-radius:8px; padding:18px 20px; margin:16px 0 20px; }
+  .static-block h3{ color:var(--yellow); font-size:16px; margin:0 0 10px; }
+  .static-block p{ font-size:14px; color:var(--grey); margin:0 0 8px; }
+  .q{ margin-bottom:20px; }
+  .q label{ display:block; font-weight:600; font-size:15px; margin-bottom:6px; color:var(--black); }
+  .q .helper{ font-size:13px; color:#777; margin:-2px 0 8px; }
+  .q input[type=text], .q input[type=email], .q textarea, .q select{
+    width:100%; padding:11px 12px; border:1px solid #ccc; border-radius:6px;
+    font-family:'Montserrat',sans-serif; font-size:14.5px; background:var(--white); color:var(--dark);
+  }
+  .q textarea{ min-height:80px; resize:vertical; }
+  .q input:focus, .q textarea:focus, .q select:focus{ outline:none; border-color:var(--red); box-shadow:0 0 0 2px rgba(244,24,35,0.15); }
+  .required-mark{ color:var(--red); }
+  .slider-row{ margin-bottom:18px; }
+  .slider-labels{ display:flex; justify-content:space-between; font-size:12.5px; font-weight:600; color:var(--dark); margin-bottom:4px; }
+  .slider-row input[type=range]{ width:100%; accent-color:var(--red); }
+  .group-block{ border-left:3px solid var(--yellow); padding-left:16px; margin-bottom:18px; }
+  .add-group-btn{
+    display:inline-block; background:none; border:2px dashed #bbb; color:#555;
+    padding:10px 16px; border-radius:6px; font-family:'Montserrat',sans-serif; font-weight:600;
+    font-size:13.5px; cursor:pointer; margin-bottom:10px;
+  }
+  .add-group-btn:hover{ border-color:var(--red); color:var(--red); }
+  .hidden{ display:none !important; }
+  .sentence-row{ display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-size:15px; margin-bottom:10px; }
+  .sentence-row span{ font-weight:600; }
+  .sentence-row input{ flex:1; min-width:160px; padding:9px 10px; border:1px solid #ccc; border-radius:6px; font-family:'Montserrat',sans-serif; }
+  .submit-bar{ text-align:center; padding:10px 0 40px; }
+  button.submit{
+    background:var(--red); color:var(--white); border:none; padding:16px 38px;
+    font-family:'Exo 2',sans-serif; font-weight:900; text-transform:uppercase; letter-spacing:0.05em;
+    font-size:15px; border-radius:6px; cursor:pointer;
+  }
+  button.submit:hover{ background:var(--red-dark); }
+  button.submit:disabled{ background:#ccc; cursor:default; }
+  #thankyou{ display:none; text-align:center; padding:60px 20px; }
+  #thankyou h2{ color:var(--black); font-size:26px; }
+  #thankyou p{ color:#555; max-width:480px; margin:0 auto; }
+  .err{ color:var(--red); font-size:13.5px; margin-top:16px; display:none; text-align:center; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">BLENDED ATHLETICS</div>
+  <h1>Trainer Brand &amp; Business Profile</h1>
+  <p>This isn't a marketing exercise. It's how we understand who you work best with, what makes you different from the rest of the team, and how you want to run your corner of this business. Be specific. Be honest. There are no right answers.</p>
+</header>
+
+<div class="wrap">
+<form id="trainerForm">
+
+  <div class="section">
+    <div class="num">START HERE</div>
+    <h2>Who's filling this out?</h2>
+    <div class="q">
+      <label>Your name <span class="required-mark">*</span></label>
+      <input type="text" name="Name" required>
+    </div>
+    <div class="q">
+      <label>Your email <span class="required-mark">*</span></label>
+      <input type="email" name="Email" required>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="num">00</div>
+    <h2>How You're Wired</h2>
+    <p class="kicker">This section gives useful context. It doesn't define you.</p>
+
+    <div class="q">
+      <label>Have you completed the BIRD Personality Assessment? <span class="required-mark">*</span></label>
+      <select name="BIRD completed" required onchange="toggleShow('birdPrimaryWrap', this.value)">
+        <option value="">Select one</option>
+        <option>YES</option><option>NO</option><option>I'M NOT SURE</option>
+      </select>
+    </div>
+    <div class="q hidden" id="birdPrimaryWrap">
+      <label>What is your primary BIRD type?</label>
+      <select name="BIRD primary type">
+        <option value="">Select one</option>
+        <option>DOVE</option><option>OWL</option><option>PEACOCK</option><option>EAGLE</option>
+      </select>
+    </div>
+
+    <div class="q">
+      <label>Have you completed the Five Love Languages assessment? <span class="required-mark">*</span></label>
+      <select name="Love Language completed" required onchange="toggleShow('lovePrimaryWrap', this.value)">
+        <option value="">Select one</option>
+        <option>YES</option><option>NO</option><option>I'M NOT SURE</option>
+      </select>
+    </div>
+    <div class="q hidden" id="lovePrimaryWrap">
+      <label>What is your primary love language?</label>
+      <select name="Love Language primary">
+        <option value="">Select one</option>
+        <option>WORDS OF AFFIRMATION</option><option>QUALITY TIME</option>
+        <option>ACTS OF SERVICE</option><option>RECEIVING GIFTS</option><option>PHYSICAL TOUCH</option>
+      </select>
+    </div>
+
+    <div class="q">
+      <label>When you're at your best, how would people describe you? <span class="required-mark">*</span></label>
+      <textarea name="Best described" required></textarea>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="num">01</div>
+    <h2>You</h2>
+    <div class="q">
+      <label>Why do you coach? <span class="required-mark">*</span></label>
+      <p class="helper">Go deeper than "I like helping people." What part of helping someone actually matters to you?</p>
+      <textarea name="Why you coach" required></textarea>
+    </div>
+    <div class="q">
+      <label>Which types of clients tend to drain you, even if they're perfectly nice people? <span class="required-mark">*</span></label>
+      <textarea name="Clients that drain you" required></textarea>
+    </div>
+    <div class="q">
+      <label>If money and lead availability didn't matter, who would you spend most of your coaching hours with, and why? <span class="required-mark">*</span></label>
+      <textarea name="Money no object" required></textarea>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="num">02</div>
+    <h2>Your Story</h2>
+    <div class="q">
+      <label>Have you experienced a significant transformation, setback, injury, failure, challenge or turning point that changed how you think about training? What did it teach you? <span class="required-mark">*</span></label>
+      <textarea name="Turning point" required></textarea>
+    </div>
+    <div class="q">
+      <label>What part of your story would make the right client think "they get it"? <span class="required-mark">*</span></label>
+      <textarea name="They get it" required></textarea>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="num">03</div>
+    <h2>Your People</h2>
+    <p class="kicker">Choosing an ideal client doesn't mean refusing to train everyone else. It means becoming exceptionally relevant to someone. Group one is required. Add a second or third only if someone real actually comes to mind.</p>
+
+    <div class="group-block">
+      <strong>Client group 1</strong>
+      <div class="q"><label>Who are they? <span class="required-mark">*</span></label><textarea name="Group 1 - who" required></textarea></div>
+      <div class="q"><label>What stage of life are they in? <span class="required-mark">*</span></label><textarea name="Group 1 - stage of life" required></textarea></div>
+      <div class="q"><label>What are they trying to accomplish? <span class="required-mark">*</span></label><textarea name="Group 1 - trying to accomplish" required></textarea></div>
+      <div class="q"><label>What are they struggling with? <span class="required-mark">*</span></label><textarea name="Group 1 - struggling with" required></textarea></div>
+      <div class="q"><label>Why do you enjoy working with them, and why do you think you're especially good at helping them? <span class="required-mark">*</span></label><textarea name="Group 1 - why you + why good" required></textarea></div>
+    </div>
+
+    <button type="button" class="add-group-btn" id="addGroup2Btn" onclick="revealGroup(2)">+ Add a second client group (optional)</button>
+
+    <div class="group-block hidden" id="group2Block">
+      <strong>Client group 2</strong>
+      <div class="q"><label>Who are they?</label><textarea name="Group 2 - who"></textarea></div>
+      <div class="q"><label>What stage of life are they in?</label><textarea name="Group 2 - stage of life"></textarea></div>
+      <div class="q"><label>What are they trying to accomplish?</label><textarea name="Group 2 - trying to accomplish"></textarea></div>
+      <div class="q"><label>What are they struggling with?</label><textarea name="Group 2 - struggling with"></textarea></div>
+      <div class="q"><label>Why do you enjoy working with them, and why do you think you're especially good at helping them?</label><textarea name="Group 2 - why you + why good"></textarea></div>
+    </div>
+
+    <button type="button" class="add-group-btn hidden" id="addGroup3Btn" onclick="revealGroup(3)">+ Add a third client group (optional)</button>
+
+    <div class="group-block hidden" id="group3Block">
+      <strong>Client group 3</strong>
+      <div class="q"><label>Who are they?</label><textarea name="Group 3 - who"></textarea></div>
+      <div class="q"><label>What stage of life are they in?</label><textarea name="Group 3 - stage of life"></textarea></div>
+      <div class="q"><label>What are they trying to accomplish?</label><textarea name="Group 3 - trying to accomplish"></textarea></div>
+      <div class="q"><label>What are they struggling with?</label><textarea name="Group 3 - struggling with"></textarea></div>
+      <div class="q"><label>Why do you enjoy working with them, and why do you think you're especially good at helping them?</label><textarea name="Group 3 - why you + why good"></textarea></div>
+    </div>
+
+    <div class="q">
+      <label>If you described more than one group above, which would you build most of your roster around for the next two years, and why?</label>
+      <textarea name="Roster choice + why"></textarea>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="num">04</div>
+    <h2>Their World</h2>
+    <div class="q"><label>What's the problem they're dealing with right now? <span class="required-mark">*</span></label><textarea name="Problem right now" required></textarea></div>
+    <div class="q"><label>What does your client think they need? <span class="required-mark">*</span></label><textarea name="What they think they need" required></textarea></div>
+    <div class="q"><label>What do you believe they actually need? <span class="required-mark">*</span></label><textarea name="What they actually need" required></textarea></div>
+  </div>
+
+  <div class="section">
+    <div class="num">05</div>
+    <h2>The Transformation</h2>
+    <div class="q"><label>If your coaching works exactly as you hope, what becomes possible in this person's life? <span class="required-mark">*</span></label><textarea name="Becomes possible" required></textarea></div>
+    <div class="q"><label>If one sentence from a client would make you think "this is exactly why I became a coach," what would you want them to say? <span class="required-mark">*</span></label><textarea name="Dream sentence" required></textarea></div>
+  </div>
+
+  <div class="section">
+    <div class="num">06</div>
+    <h2>Your Difference</h2>
+    <div class="q">
+      <label>Blended has thirteen coaches on the personal training team, each with their own specialty and style. Compared to your actual teammates, not coaches in general, what do you offer that's genuinely different? <span class="required-mark">*</span></label>
+      <p class="helper">Think about the real people you work alongside, not a hypothetical competitor. This is what helps us match the right prospect to you instead of someone else on the team.</p>
+      <textarea name="Different from teammates" required></textarea>
+    </div>
+    <div class="q"><label>What problem do you want your name associated with? <span class="required-mark">*</span></label><textarea name="Problem you own" required></textarea></div>
+    <div class="q"><label>How do you approach solving that problem? <span class="required-mark">*</span></label><textarea name="How you solve it" required></textarea></div>
+  </div>
+
+  <div class="section">
+    <div class="num">07</div>
+    <h2>Your Coaching Style</h2>
+    <p class="kicker">Drag each slider to where you actually land, not where you think you should.</p>
+
+    <div class="slider-row"><div class="slider-labels"><span>HIGH ENERGY</span><span>CALM</span></div><input type="range" name="Spectrum - energy" min="1" max="10" value="5"></div>
+    <div class="slider-row"><div class="slider-labels"><span>DIRECT</span><span>GENTLE</span></div><input type="range" name="Spectrum - direct" min="1" max="10" value="5"></div>
+    <div class="slider-row"><div class="slider-labels"><span>HIGHLY TECHNICAL</span><span>KEEP IT SIMPLE</span></div><input type="range" name="Spectrum - technical" min="1" max="10" value="5"></div>
+    <div class="slider-row"><div class="slider-labels"><span>HIGHLY STRUCTURED</span><span>FLEXIBLE</span></div><input type="range" name="Spectrum - structure" min="1" max="10" value="5"></div>
+    <div class="slider-row"><div class="slider-labels"><span>PUSH ME</span><span>REASSURE ME</span></div><input type="range" name="Spectrum - push" min="1" max="10" value="5"></div>
+    <div class="slider-row"><div class="slider-labels"><span>COMPETITIVE</span><span>COLLABORATIVE</span></div><input type="range" name="Spectrum - compete" min="1" max="10" value="5"></div>
+    <div class="slider-row"><div class="slider-labels"><span>SERIOUS</span><span>PLAYFUL</span></div><input type="range" name="Spectrum - serious" min="1" max="10" value="5"></div>
+
+    <div class="q"><label>What do you want a client to say it FEELS like to train with you? <span class="required-mark">*</span></label><textarea name="Feels like" required></textarea></div>
+  </div>
+
+  <div class="section">
+    <div class="num">08</div>
+    <h2>Your Brand</h2>
+    <div class="q"><label>What 3 to 5 principles should define how you coach? <span class="required-mark">*</span></label><textarea name="Principles" required></textarea></div>
+    <div class="q"><label>What do you want someone to say about you when you're not in the room? <span class="required-mark">*</span></label><textarea name="Reputation" required></textarea></div>
+  </div>
+
+  <div class="section">
+    <div class="num">09</div>
+    <h2>The Brand You're Building</h2>
+    <p class="kicker">Complete this sentence. Don't worry about making it sound like marketing copy.</p>
+    <div class="sentence-row"><span>I help</span><input type="text" name="Sentence - who" required placeholder="who"></div>
+    <div class="sentence-row"><span>who are struggling with</span><input type="text" name="Sentence - problem" required placeholder="the problem"></div>
+    <div class="sentence-row"><span>so they can</span><input type="text" name="Sentence - transformation" required placeholder="the transformation"></div>
+    <div class="sentence-row"><span>through</span><input type="text" name="Sentence - approach" required placeholder="your approach"></div>
+  </div>
+
+  <div class="section">
+    <div class="num">10</div>
+    <h2>Running Your Business</h2>
+
+    <div class="static-block">
+      <h3>THIS PART ISN'T ABOUT YOUR BRAND. IT'S ABOUT YOUR BUSINESS.</h3>
+      <p>Every lead that comes through Blended starts in one place: a single consultation, run by the team, before anyone gets matched to a coach. That protects you from chasing your own leads, and protects the prospect from guessing who's right for them.</p>
+      <p>But it also means you're the one running your corner of this business. Nobody else can decide who you want to work with, how you want to run your sessions, or what standard you expect your clients to hold.</p>
+      <p>If a client isn't a fit anymore, they give notice before the 15th of the month or two weeks, whichever applies, and we pair them with someone who can meet their needs. Management isn't the referee for a standard you never set. So set it now, while it's easy to be clear.</p>
+    </div>
+
+    <div class="q"><label>How do you see your coaching practice running under the Blended umbrella, long term? <span class="required-mark">*</span></label><p class="helper">Think roster size, specialties, how booked out you want to be, where this goes in a year or two.</p><textarea name="Business vision" required></textarea></div>
+
+    <div class="q">
+      <label>How full or selective do you want your roster to be right now? <span class="required-mark">*</span></label>
+      <select name="Roster fullness" required>
+        <option value="">Select one</option>
+        <option>WIDE OPEN, I WANT MORE CLIENTS</option>
+        <option>SELECTIVE, THE RIGHT FIT MATTERS MORE THAN VOLUME</option>
+        <option>NEARLY FULL, I'M BEING CAREFUL ABOUT WHO I ADD</option>
+        <option>FULL, I'M NOT TAKING ON NEW CLIENTS RIGHT NOW</option>
+      </select>
+    </div>
+
+    <div class="q"><label>What do you expect from a client in terms of communication and showing up prepared? <span class="required-mark">*</span></label><textarea name="Communication expectations" required></textarea></div>
+
+    <div class="static-block">
+      <h3>SET THE STANDARD. THEN HOLD YOURSELF TO IT.</h3>
+      <p>Whatever you expect from a client, you need to be willing to give back. If you expect notice before a cancellation, give the same notice when you need to reschedule. That's what makes this yours to run, not something leadership has to police.</p>
+    </div>
+
+    <div class="q"><label>What's your cancellation and no-show policy for your 1:1 clients? <span class="required-mark">*</span></label><p class="helper">Be specific. How much notice do you require, and what happens if that notice isn't given?</p><textarea name="Cancellation policy" required></textarea></div>
+
+    <div class="q"><label>What notice will you commit to giving a client if you need to cancel or reschedule on your end? <span class="required-mark">*</span></label><textarea name="Your own standard" required></textarea></div>
+  </div>
+
+  <div class="submit-bar">
+    <button type="submit" class="submit" id="submitBtn">SUBMIT MY PROFILE</button>
+    <div class="err" id="errMsg">Something went wrong sending this. Please try again, or let Kimberley know if it keeps happening.</div>
+  </div>
+</form>
+
+<div id="thankyou">
+  <h2>Thanks, that's in.</h2>
+  <p>Your answers have been sent through. Kimberley or Sebastian will follow up with you directly about your Brand Blueprint.</p>
+</div>
+
+</div>
+
+<script>
+// ======================================================================
+// PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL HERE (see setup instructions)
+// ======================================================================
+const SUBMIT_URL = "https://script.google.com/macros/s/AKfycbx4BEQviLhKkWlfA16KHiYHbjSYLNz8qEX2LvebUWt3RRQOM5vEO6pf3jYC4on3Ol43/exec";
+
+function toggleShow(id, value){
+  const el = document.getElementById(id);
+  if(value === "YES"){ el.classList.remove('hidden'); }
+  else { el.classList.add('hidden'); }
+}
+
+function revealGroup(n){
+  if(n === 2){
+    document.getElementById('group2Block').classList.remove('hidden');
+    document.getElementById('addGroup2Btn').classList.add('hidden');
+    document.getElementById('addGroup3Btn').classList.remove('hidden');
+  }
+  if(n === 3){
+    document.getElementById('group3Block').classList.remove('hidden');
+    document.getElementById('addGroup3Btn').classList.add('hidden');
+  }
+}
+
+document.getElementById('trainerForm').addEventListener('submit', function(e){
+  e.preventDefault();
+
+  if (SUBMIT_URL.indexOf('PASTE_YOUR') === 0){
+    alert('This form is not connected to a sheet yet. See the setup instructions before using it.');
+    return;
+  }
+
+  const btn = document.getElementById('submitBtn');
+  const errMsg = document.getElementById('errMsg');
+  btn.disabled = true;
+  btn.textContent = 'SENDING...';
+  errMsg.style.display = 'none';
+
+  const formData = new FormData(e.target);
+  const payload = { "Timestamp": new Date().toISOString() };
+  for (const [key, value] of formData.entries()){
+    payload[key] = value;
+  }
+
+  fetch(SUBMIT_URL, {
+    method: 'POST',
+    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+    body: JSON.stringify(payload)
+  })
+  .then(function(res){
+    document.getElementById('trainerForm').style.display = 'none';
+    document.getElementById('thankyou').style.display = 'block';
+    window.scrollTo(0,0);
+  })
+  .catch(function(err){
+    btn.disabled = false;
+    btn.textContent = 'SUBMIT MY PROFILE';
+    errMsg.style.display = 'block';
+  });
+});
+</script>
+
+</body>
+</html>
